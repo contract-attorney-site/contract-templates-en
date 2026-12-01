@@ -1,0 +1,36 @@
+{
+ "name": "Contract Attorney | Contract Templates Store",
+ "short_name": "Contract Attorney",
+ "description": "Editable contract templates in Word and PDF for $2.00 each.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "/contract-templates-en/index.html",
+ "scope": "/contract-templates-en/",
+ "display": "standalone",
+ "background_color": "#0a234c",
+ "theme_color": "#0a234c",
+ "icons": [
+  {
+   "src": "/contract-templates-en/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/contract-templates-en/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/contract-templates-en/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/contract-templates-en/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
