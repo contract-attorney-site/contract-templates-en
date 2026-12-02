@@ -13,3 +13,14 @@
 - [Custom drafting](https://contract-attorney-site.github.io/contract-templates-en/): a contract written for your specific case for $25, payment after you receive and accept the work, via WhatsApp.
 - [Main site](https://www.contract-attorney.net/) | [Arabic store](https://contract-attorney-site.github.io/contract-templates-ar/) | [Blog](https://contract-attorney-site.github.io/blog/)
 - Official X account: https://x.com/1contractstore
+
+## Ready-made templates (8)
+
+- [Brokerage Contract](https://contract-attorney-site.github.io/contract-templates-en/broker.html)
+- [Freelance Agreement](https://contract-attorney-site.github.io/contract-templates-en/freelance.html)
+- [Lease Contract](https://contract-attorney-site.github.io/contract-templates-en/rent.html)
+- [Non-Disclosure Agreement (NDA)](https://contract-attorney-site.github.io/contract-templates-en/nda.html)
+- [Partnership Contract](https://contract-attorney-site.github.io/contract-templates-en/partner.html)
+- [Sale Contract](https://contract-attorney-site.github.io/contract-templates-en/sale.html)
+- [Services Agreement](https://contract-attorney-site.github.io/contract-templates-en/services.html)
+- [Social Media Accounts Management Contract](https://contract-attorney-site.github.io/contract-templates-en/social-media-management.html)
