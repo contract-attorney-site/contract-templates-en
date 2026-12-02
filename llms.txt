@@ -11,7 +11,7 @@
 ## Other services
 
 - [Custom drafting](https://en.arabiccontracts.com/): a contract written for your specific case for $25, payment after you receive and accept the work, via WhatsApp.
-- [Main site](https://www.contract-attorney.net/) | [Arabic store](https://arabiccontracts.com/) | [Blog](https://contract-attorney-site.github.io/blog/)
+- [Main site](https://www.contract-attorney.net/) | [Arabic store](https://arabiccontracts.com/) | [Blog](https://blog.arabiccontracts.com/)
 - Official X account: https://x.com/1contractstore
 
 ## Ready-made templates (8)
