@@ -4,23 +4,23 @@
 
 ## Buying
 
-- [Catalog](https://contract-attorney-site.github.io/contract-templates-en/): fixed prices, $2.00 for contracts and $1.00 for forms and letters, via Payhip.
+- [Catalog](https://en.arabiccontracts.com/): fixed prices, $2.00 for contracts and $1.00 for forms and letters, via Payhip.
 - Every purchased template arrives as an editable Word file plus a print-ready PDF, watermark-free.
 - Templates are guidance, not legal advice; adapt them to your case and the applicable law.
 
 ## Other services
 
-- [Custom drafting](https://contract-attorney-site.github.io/contract-templates-en/): a contract written for your specific case for $25, payment after you receive and accept the work, via WhatsApp.
-- [Main site](https://www.contract-attorney.net/) | [Arabic store](https://contract-attorney-site.github.io/contract-templates-ar/) | [Blog](https://contract-attorney-site.github.io/blog/)
+- [Custom drafting](https://en.arabiccontracts.com/): a contract written for your specific case for $25, payment after you receive and accept the work, via WhatsApp.
+- [Main site](https://www.contract-attorney.net/) | [Arabic store](https://arabiccontracts.com/) | [Blog](https://contract-attorney-site.github.io/blog/)
 - Official X account: https://x.com/1contractstore
 
 ## Ready-made templates (8)
 
-- [Brokerage Contract](https://contract-attorney-site.github.io/contract-templates-en/broker.html)
-- [Freelance Agreement](https://contract-attorney-site.github.io/contract-templates-en/freelance.html)
-- [Lease Contract](https://contract-attorney-site.github.io/contract-templates-en/rent.html)
-- [Non-Disclosure Agreement (NDA)](https://contract-attorney-site.github.io/contract-templates-en/nda.html)
-- [Partnership Contract](https://contract-attorney-site.github.io/contract-templates-en/partner.html)
-- [Sale Contract](https://contract-attorney-site.github.io/contract-templates-en/sale.html)
-- [Services Agreement](https://contract-attorney-site.github.io/contract-templates-en/services.html)
-- [Social Media Accounts Management Contract](https://contract-attorney-site.github.io/contract-templates-en/social-media-management.html)
+- [Brokerage Contract](https://en.arabiccontracts.com/broker.html)
+- [Freelance Agreement](https://en.arabiccontracts.com/freelance.html)
+- [Lease Contract](https://en.arabiccontracts.com/rent.html)
+- [Non-Disclosure Agreement (NDA)](https://en.arabiccontracts.com/nda.html)
+- [Partnership Contract](https://en.arabiccontracts.com/partner.html)
+- [Sale Contract](https://en.arabiccontracts.com/sale.html)
+- [Services Agreement](https://en.arabiccontracts.com/services.html)
+- [Social Media Accounts Management Contract](https://en.arabiccontracts.com/social-media-management.html)
