@@ -205,3 +205,9 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 
 /*d13b: review platform chip — darken gold text to WCAG AA on its cream pill (was 4.06)*/
 .rev-plat{color:#7d6230;border-color:#dcc98f}
+
+/* Ad slots (Adsterra): centered, leaderboard hidden on narrow screens */
+.ads{margin:24px auto 0;text-align:center;clear:both}
+.ads .ad-unit{margin:0 auto}
+.ads .ad-leader{margin-bottom:16px;max-width:100%;overflow:hidden}
+@media (max-width:760px){.ads .ad-leader{display:none}}
