@@ -1,0 +1,22 @@
+name: retire-subdomain
+on:
+  push:
+    paths:
+      - '.github/workflows/retire-subdomain.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          printf '%s' 'H4sIAAAAAAAAA+2czXKjOBDHc85TMPiyWzuEbzO1i7ntcW/7AjLIRjUgsZLsTN5+RRx7vBgWm4rALvp3iMuO1DSm+XfTUhI4wUsuy+JJI45iGQT1qxuFzvlrjessvSc39J0gijzXV5+76sV7MhydTh3ZCYm4YTwJRLM1+9E5ru/3D0r8JWOpfKuwUUdBEtc/jQLR7crE1FTvMcqSuMQSGWmOuMByZe7kxvpmJs+Hjykq8crcE/xaMS5NI2VUYqqGvZJM5qsM70mKrfc3XwklkqDCEikq8MqtbUgiC5z8xfY4MyQzZI6NP+m2ICI3hGQcx/ZhxHNcEPrd4LhYmSmijBJlwzRyjjcrM5eyEr/bNuJoTdLaA45SKV5SVtqY2g1fOVszKc48pYzQDP/4umFFwV5Po2urFv5nR/ZqDt5wLPKzSc4fO16srjiySDmpZFKwFEnC6AvHVYFS/Euv17+Z5q+x/TH9ObYP12LNsrckrpK/cyKMCm3VlUPCKI9fYIyu/U56BsQ2Sl5iu0pi+3BI+z1CnqeOWOAzWXP2HXO9KaBP/z1v2dB/33Vd0P8xmIX+Lw5RrrTSQluOcan8my4ndHkzNE+02tOaO9rPYMAkyDFTU18mdZXs92DXlAZur/8DfxmC/o/BLPQf6n+o/4FWVFRjdbunWOMjwID6Pwyh/h+FWej/4hTld1H/d3gzuP5vs6e3/m89gwGTIMdMjc66/0hv/R+Fzf5/5C9B/8dgFvr/qPX/aYpS6RweBYDPh2Zo8vVfL4ya+u9HPuj/GMxC/xdquJURkRZM7Ph9PAT8n0uDnwQ6jep9HOg+l6EzIeOMBGXS2hCpNQfc3v/3PQf0fxRmof+PWv9D/x/QTIW4pJo3APXW/4Fzof9RAPo/BrPQ/8VHlIucVHdR/Hf6M7jyb7eot+zvOItB0yDbTEPFyR6lb5Pu/6k3+zf2/wQO7P8ZhVno/zHIp1P8cw+GavzJhlZV/+nplQNBuR8ZFRI7mmmV/37995rrv4Hngv6Pwiz0/yPIp5P/MweGqv/RhFbxP/l53TiQ/oeHqyDWvQDc2/9xg+b6bxjB3/+Owiz0f6E0m2TKqfrYBUYCT9j7afVlcN/n0prenk+L9zdPgbRxPwh1I06t/27U7P97YRCB/o/BPPS/jnKLbawtY5mYUPsv/Bis+/+1pFfzG17fNBy0/r4RmNf3p9CZA26v//0ggP7PKMxE/w9Rfhdrv62+DM8DF9Y054JL72+eAjnhfhAsrW/IEmcEWSWiKjLKz24J9e//b67/Lj34/w/jMBP9b4/yKbNAt0fDc0GHTc0ZoetMBk6E7DAmEvNS6F3+vWL9t9n/CZwQ+j+jMAv9PwT5dGr/8/hDtf3DglYlP3p51TBQaQAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4H/4FlBc5zwB4AAA=' | base64 -d > /tmp/s.tgz
+          tar xzf /tmp/s.tgz -C .
+          ls -1 *.html */index.html | head -20
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'retire: every page redirects to arabiccontracts.com/en (no purchase text)' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
