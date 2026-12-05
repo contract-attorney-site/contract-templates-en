@@ -1,0 +1,21 @@
+name: retire-subdomain-cleanup
+on:
+  push:
+    paths:
+      - '.github/workflows/retire-subdomain-cleanup.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          printf '%s' 'H4sIAAAAAAAAA+1YUXMaNxD2M79iix8Mqbk7INhtDGTcOOlLkvEk9uQh0wdZt4CKTrpKwphJ/d+70sFh03GwJ3HSTG8fOO5u99NqV/ftSlG88+iSkBz2ev7aPuwlN68r2Wn3usnTw8NO96Czk7Tb7aSzA73Hd21nZ2YdMwA7lqn0Ql/dqbft/Q8qUSxlZiN35R5vDJ/gg6dP78p/t3twuJH/zkGnuwPJ47m0lv95/nfhhVbOMO7gDLNcMocW3jttEBov1VgKO2nC33Bs2IXgpa6t1YbwDlm6aGUsRVhqAl9huRJrZHQGboJgA6geAVPAHN0oXMBcuAl0kp9hgcxY/7aESA0bOaHGEby8RLMoIUF4UMRnHghT4diFRPigTQojQf9yObPAIDdCuZbxPsLpyat9UBpytshQufDfirFqzfKoVtvdhbPJeg7Bz1qtBR9vPfmjMXEut8/imIVYrPy0EddZjCpukkNSljDrCDCatncYnIZUz5XULI08/jKo94An7BBCliFIcWEYxUOoZVb2aVyrwxAe9uzWwOOZSJni6OfsQOKYSWDppeB4RFeWOw+cedcWemaAM4sU1zQMx/JcCh7CK9m8iNQrP5F/zbEIF93oEOBynWwN2i6WRq3Vyxaqpsf7zegpGjZGOB7TqF5nO97FyqjFVkYBzPstfSAeAjZaGW2AvUMrUroRFMzXSCHbDmXWJi3pTQLQW61aJ8Jyqe3M3HANGm9PjpvbURXZp6X9hpenzDiFxk5E/pBJ52uzDcD3TIYP+HetU/sQSEuGLT1qjb1hAYXGr8EHgRQmmz5p7rPwhoiAwRumKPMhgA8BDhCtzEMQna0gmmG9v6D6QAS2IqOw0JfP+L0WOQ/K5eKOJi6TnirWRDc3wjlUMNKGHtscuRgRLfhPcR/O359AL4EcTWmwTzwmUiCH6KH/TufaTD0rGuQoLjENHzDjHHOHafHZvvYffnA+LDcmMjRbI5OWqrGvAR/P0GR2q5XzWoXBqRGXjC+2muSFXmH0DkczlW61MUGtMHmh9VTgdtd4oRc3a9+77P5nJIrtPPrTPuoYW/q/dtI72Oz/ksOq//smEj8h2nDCYOpbDCKRibbO90dSqzHxi2ddaiXKBi6Cc2VwLKwnH88znKqZAS3pH+MTtBE8iWsW5ShiaUqdm3KvvTJVlMaeUBRsKff2AWEwhE8Q9OxU5B+Y8PTaaB7BdfPoLnv6lokoHJYANQCM5mR7TpVVNhrMLhSHRnP1Ejxp0nymFgbAvOLKyykuLI0WdIoXp9SoCosROdiY2ihjeWPqcZYGKUp02Jg2m7esgqdFQAxzQqtoVsZnhV/4wNc+BCMuBU3OD+T45JgG/eQWOXW1e3OhqE3cu15Z24gqw0vyosGDP5Fil2JMYWjwaGZkM+IeobGc9XXh33Wz4f98JpgjJKt1KmghUNb9ZCkPvpWds4UFhS5UlydxyMv3Xq2VfG0h/hfUxrM8usrkI42xhf+TbtLd4P9uhy4V/38D6T+nvANtsC1x16DejpI6oOI6JRYY1M/PXrV+qT8f1vpENBYdkLKyg7rvs6jNms/n0XL52EibcWyJKjNmV2sqTqJf60NiI28+7EvNh1s6tH7slfqSWZfpdNhJOgetdqeV9OjF8lk/9mC1cCGXhhUpfYlEcbntLnfztAH/qqfCDz//7XXb3er891vIXfmnHgSvwmb1y8fY3v9vnv8ehvxX/P/40v8p1dw3nuBzPez7X5DMkz+qOt0jI8rN0DHgE2aIcAf1mRtRVSAKDo8Vy3BQvxQ4z7Vx9XBMQY3moD4XqZsMUgynNuFmXygRTsAsZxIHbY/hhJM4fKP9uYXTYaNx69y1Hxcatb4UakqbFTmoc6a0EoRRh4nBUVGPPlNVNnw1+kI7e8NTpcNy3x9pKfW81PaoLfxrJi7JBkcG7eSGUXJEBWhwj5EtNyJ3QypsxQbBIH1mHBtbvW7246UtVbsiERc6XQz7+fDMb9VyfzY6YRayVfT67L4B2VqH2TDqxzlV22LIOCyPqtZWUkkllVRSSSWVVFLJjyz/AFKARjEAKAAA' | base64 -d > /tmp/s.tgz
+          tar xzf /tmp/s.tgz -C .
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'cleanup: llms.txt, sitemap, nested stub, self-destruct service worker (no purchase text)' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
